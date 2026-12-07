@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warung Senja — Buku Resep yang Hilang</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1a0f08; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); }
+  canvas { width: 100%; height: 100%; display: block; background: #2a1608; cursor: pointer; }
+  #hint { position: absolute; left: 12px; bottom: 8px; color: #f5d9a8; opacity: .55;
+    font: 12px/1.4 Georgia, serif; pointer-events: none; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Klik untuk berinteraksi &nbsp;·&nbsp; H: petunjuk &nbsp;·&nbsp; M: suara &nbsp;·&nbsp; Esc: jeda</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
